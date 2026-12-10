@@ -1,0 +1,6 @@
+{
+  "name": "Il Compagno Raro",
+  "description": "Gioco a quiz spaziale sui compagni di classe: scopri le risposte più rare e viaggia tra le stelle a suon di anni luce.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

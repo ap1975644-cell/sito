@@ -1,0 +1,302 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: #04060c;
+    color: #f1f5f9;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Outfit', system-ui, sans-serif;
+  }
+
+  .font-mono-num {
+    font-family: 'JetBrains Mono', ui-monospace, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.bg-star-grid {
+  background-image:
+    linear-gradient(to right, rgba(56, 189, 248, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(56, 189, 248, 0.035) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+@keyframes floatShip {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(-0.8deg);
+  }
+  50% {
+    transform: translate3d(0, -4px, 0) rotate(1.2deg);
+  }
+}
+
+@keyframes boostShip {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  26% {
+    transform: translate3d(20px, -2px, 0) scale(1.15) rotate(2deg);
+  }
+  65% {
+    transform: translate3d(7px, 0, 0) scale(1.05);
+  }
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes thrusterFlicker {
+  0%, 100% {
+    transform: scaleX(1) scaleY(1);
+    opacity: 0.92;
+  }
+  50% {
+    transform: scaleX(1.36) scaleY(0.84);
+    opacity: 1;
+  }
+}
+
+@keyframes shakeGentle {
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  20% { transform: translate3d(-6px, 0, 0); }
+  40% { transform: translate3d(6px, 0, 0); }
+  60% { transform: translate3d(-4px, 0, 0); }
+  80% { transform: translate3d(4px, 0, 0); }
+}
+
+@keyframes popSlide {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 12px, 0) scale(0.975);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes scoreFloatUp {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 18px, 0) scale(0.8);
+  }
+  22% {
+    opacity: 1;
+    transform: translate3d(0, -4px, 0) scale(1.12);
+  }
+  75% {
+    opacity: 1;
+    transform: translate3d(0, -16px, 0) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(0, -34px, 0) scale(0.95);
+  }
+}
+
+@keyframes podiumRise {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 22px, 0) scale(0.96);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes lockPulse {
+  0% {
+    transform: scale(0.94);
+    opacity: 0.75;
+  }
+  55% {
+    transform: scale(1.03);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes sheenSweep {
+  0% {
+    transform: translateX(-140%) skewX(-20deg);
+  }
+  100% {
+    transform: translateX(250%) skewX(-20deg);
+  }
+}
+
+@keyframes cometSweep {
+  0% {
+    opacity: 0;
+    transform: translate3d(-120%, 30%, 0) rotate(-12deg);
+  }
+  30% {
+    opacity: 0.95;
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(220%, -40%, 0) rotate(-12deg);
+  }
+}
+
+@keyframes bracketSnap {
+  0% {
+    opacity: 0;
+    transform: scale(1.12);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes tierScontata {
+  0% { opacity: 0; transform: translate3d(0, 6px, 0); }
+  35% { transform: translate3d(-6px, 0, 0); }
+  65% { transform: translate3d(5px, 0, 0); }
+  100% { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+
+@keyframes tierFurbo {
+  0% { opacity: 0; transform: translate3d(-18px, 0, 0) scale(0.97); }
+  100% { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+}
+
+@keyframes tierInteressante {
+  0% { opacity: 0; transform: scale(0.92); }
+  60% { transform: scale(1.03); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+@keyframes tierRara {
+  0% { opacity: 0; transform: scale(0.84) rotate(-1.5deg); }
+  60% { transform: scale(1.04) rotate(0.6deg); }
+  100% { opacity: 1; transform: scale(1) rotate(0deg); }
+}
+
+@keyframes tierColpoBasso {
+  0% { opacity: 0; transform: scale(1.12); }
+  48% { transform: scale(0.97); }
+  75% { transform: scale(1.02); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+@keyframes tierUnoSuMille {
+  0% { opacity: 0; transform: scale(0.72) rotate(-2.5deg); }
+  48% { opacity: 1; transform: scale(1.06) rotate(1deg); }
+  74% { transform: scale(0.985) rotate(-0.4deg); }
+  100% { opacity: 1; transform: scale(1) rotate(0deg); }
+}
+
+@keyframes confettiFall {
+  0% {
+    opacity: 1;
+    transform: translate3d(0, -14px, 0) rotate(0deg) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(var(--tx, 30px), 240px, 0) rotate(var(--rot, 360deg)) scale(0.65);
+  }
+}
+
+@keyframes shockwaveRing {
+  0% {
+    opacity: 0.85;
+    transform: scale(0.35);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(2.6);
+  }
+}
+
+.animate-float-ship {
+  animation: floatShip 3.1s ease-in-out infinite;
+  will-change: transform;
+}
+
+.animate-boost-ship {
+  animation: boostShip 0.78s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: transform;
+}
+
+.animate-thruster {
+  animation: thrusterFlicker 0.22s ease-in-out infinite;
+  transform-origin: right center;
+}
+
+.animate-shake {
+  animation: shakeGentle 0.36s ease-in-out;
+}
+
+.animate-pop-slide {
+  animation: popSlide 0.26s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-score-float {
+  animation: scoreFloatUp 1.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-lock-pulse {
+  animation: lockPulse 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-bracket-snap {
+  animation: bracketSnap 0.32s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-sheen::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  width: 45%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.14), transparent);
+  animation: sheenSweep 1.05s ease-out 0.1s forwards;
+  pointer-events: none;
+}
+
+.anim-tier-scontata {
+  animation: tierScontata 0.38s ease-out forwards;
+}
+.anim-tier-furbo {
+  animation: tierFurbo 0.34s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+.anim-tier-interessante {
+  animation: tierInteressante 0.38s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+.anim-tier-rara {
+  animation: tierRara 0.44s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+.anim-tier-colpo-basso {
+  animation: tierColpoBasso 0.48s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+.anim-tier-uno-su-mille {
+  animation: tierUnoSuMille 0.58s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float-ship,
+  .animate-boost-ship,
+  .animate-thruster,
+  .animate-shake,
+  .animate-pop-slide,
+  .animate-score-float,
+  .animate-lock-pulse,
+  .animate-bracket-snap,
+  .anim-tier-scontata,
+  .anim-tier-furbo,
+  .anim-tier-interessante,
+  .anim-tier-rara,
+  .anim-tier-colpo-basso,
+  .anim-tier-uno-su-mille {
+    animation: none !important;
+  }
+}
